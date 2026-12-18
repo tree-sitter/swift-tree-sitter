@@ -33,13 +33,13 @@ And yet there's more! If you are looking a higher-level system for syntax highli
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/tree-sitter/swift-tree-sitter"),
+    .package(url: "https://github.com/tree-sitter/swift-tree-sitter", from: "0.9.0"),
 ],
 targets: [
     .target(
         name: "MySwiftTreeSitterTarget",
         dependencies: [
-            .product(name: "SwiftTreeSitter", package: "swift-tree-sitter", from: "0.9.0"),
+            .product(name: "SwiftTreeSitter", package: "swift-tree-sitter"),
         ]
     ),
     .target(
